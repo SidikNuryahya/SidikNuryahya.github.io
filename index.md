@@ -1,7 +1,11 @@
 ---
-title: Welcome to My Personal Space.
-layout: home
+title: sidik nuryahya
+layout: page
 ---
+<div class="hero">
+  <div class="moon"></div>
+  <h1># Welcome to My Personal Space.</h1>
+  <p class="tagline">
 **Curiosity drives exploration. Conviction shapes direction.**
 
 Hello, and welcome to my personal space.
@@ -15,3 +19,10 @@ My approach to life is grounded in pragmatism, independent thinking, and persona
 **I don't claim to have all the answers. I am here to explore, question, build, and continuously evolve.**
 
 Selamat datang. This is a space where curiosity meets conviction, ideas are explored, and possibilities are continuously pursued.
+</p>
+  <p class="links">
+    <a href="/resume/">Resume</a>
+    <a href="/projects/">Projects</a>
+    <a href="/blog/">Tulisan</a>
+  </p>
+</div>
