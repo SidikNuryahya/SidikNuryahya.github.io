@@ -4,7 +4,7 @@ layout: page
 ---
 <div class="hero">
   <div class="moon"></div>
-  <h1><b>Welcome to My Personal Space.</b></h1>
+  <h1>Welcome to My Personal Space.</h1>
   <p class="tagline">
 <b>Curiosity drives exploration. Conviction shapes direction.</b>
 
