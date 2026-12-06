@@ -2,3 +2,6 @@ title: Sidik Nuryahya
 description: Resume, Project, and My own Opinion
 theme: minima
 baseurl: ""
+header_pages:
+  - resume.md
+  - projects.md
