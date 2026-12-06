@@ -1,5 +1,5 @@
 ---
 layout: page
 title: project
-permalink: /projects/
+permalink: /project/
 ---
