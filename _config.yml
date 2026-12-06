@@ -5,4 +5,4 @@ baseurl: ""
 header_pages:
   - resume.md
   - projects.md
-  - posts
+  - posts.md
