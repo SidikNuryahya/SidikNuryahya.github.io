@@ -4,9 +4,7 @@ layout: page
 <div class="hero">
   <div class="moon"></div>
   <h1>Welcome to My Personal Space.</h1>
-  <p class="tagline">
-<b>Curiosity drives exploration. Conviction shapes direction.</b>
-
+  <p class="tagline"><b>Curiosity drives exploration. Conviction shapes direction.</b>
 Hello, and welcome to my personal space.
 
 I am an IT enthusiast and interdisciplinary thinker with a growing interest in Artificial Intelligence, Data Science, Robotics, and AI Research. Beyond technology, I find myself drawn to the complexities of law, society, economics, and the ideas that shape the world around us.
@@ -17,5 +15,5 @@ My approach to life is grounded in pragmatism, independent thinking, and persona
 
 <b>I don't claim to have all the answers. I am here to explore, question, build, and continuously evolve.</b>
 
-Selamat datang. This is a space where curiosity meets conviction, ideas are explored, and possibilities are continuously pursued.
+Selamat datang. This is a space where curiosity meets conviction, ideas are explored, and possibilities are continuously pursued.</p>
 </div>
