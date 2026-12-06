@@ -5,5 +5,5 @@ theme: minima
 baseurl: ""
 header_pages:
   - resume.md
-  - projects.md
+  - PageProjects.md
   - PagePosts.md
