@@ -3,11 +3,70 @@
 
 @import "minima";
 
-/* CSS kamu di bawah sini */
-body {
-  font-family: Georgia, serif;
+:root {
+  --bg: #1b2036;
+  --bg-soft: #242b47;
+  --text: #d9dbe8;
+  --muted: #9aa0bd;
+  --moon: #f3e3b3;
+  --amber: #e8a96b;
+  --line: rgba(255, 255, 255, 0.08);
 }
 
-a:hover {
-  color: Crimson;
+body {
+  background:
+    radial-gradient(ellipse at 85% -10%, rgba(243, 227, 179, 0.14), transparent 55%),
+    var(--bg);
+  background-attachment: fixed;
+  color: var(--text);
+}
+
+h1, h2, h3, h4 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  color: var(--text);
+}
+
+a, a:visited { color: var(--moon); }
+a:hover { color: var(--amber); }
+
+.site-header { border-top: 0; border-bottom: 1px solid var(--line); }
+.site-title, .site-title:visited { color: var(--moon); font-family: Georgia, serif; }
+.site-nav { background-color: var(--bg-soft); border-color: var(--line); }
+.site-nav .page-link { color: var(--muted); }
+.site-nav .page-link:hover { color: var(--moon); }
+.site-footer { border-top: 1px solid var(--line); color: var(--muted); }
+.post-meta { color: var(--muted); }
+pre, code { background: var(--bg-soft); border-color: var(--line); }
+
+.post-title:empty { display: none; }
+
+/* Home */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: none; }
+}
+
+.hero { padding: 12vh 0 8vh; animation: fade-up 0.9s ease-out both; }
+.hero h1 { font-size: 2.6rem; margin-bottom: 0.4em; }
+.hero .tagline { color: var(--muted); font-size: 1.15rem; max-width: 32em; }
+.hero .links a {
+  margin-right: 1.2em;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(243, 227, 179, 0.4);
+  padding-bottom: 2px;
+}
+.hero .links a:hover { border-color: var(--amber); }
+
+.moon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--moon);
+  box-shadow: 0 0 40px 8px rgba(243, 227, 179, 0.25);
+  margin-bottom: 1.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero { animation: none; }
 }
