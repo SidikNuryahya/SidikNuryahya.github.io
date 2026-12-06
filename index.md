@@ -4,9 +4,9 @@ layout: page
 ---
 <div class="hero">
   <div class="moon"></div>
-  <h1># Welcome to My Personal Space.</h1>
+  <h1><b>Welcome to My Personal Space.</b></h1>
   <p class="tagline">
-**Curiosity drives exploration. Conviction shapes direction.**
+<b>Curiosity drives exploration. Conviction shapes direction.</b>
 
 Hello, and welcome to my personal space.
 
@@ -16,7 +16,7 @@ I believe that knowledge should not be confined by disciplinary boundaries. Expl
 
 My approach to life is grounded in pragmatism, independent thinking, and personal idealism. I pursue my ambitions with strategic intent, compete primarily with my own limitations, and remain open to having my beliefs challenged—even when it means reconsidering what I once held to be true.
 
-**I don't claim to have all the answers. I am here to explore, question, build, and continuously evolve.**
+<b>I don't claim to have all the answers. I am here to explore, question, build, and continuously evolve.</b>
 
 Selamat datang. This is a space where curiosity meets conviction, ideas are explored, and possibilities are continuously pursued.
 </p>
