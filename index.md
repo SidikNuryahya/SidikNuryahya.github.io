@@ -1,4 +1,5 @@
 ---
+title: home
 layout: home
 ---
 # Welcome to My Personal Space.
