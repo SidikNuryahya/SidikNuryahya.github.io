@@ -19,10 +19,4 @@ My approach to life is grounded in pragmatism, independent thinking, and persona
 <b>I don't claim to have all the answers. I am here to explore, question, build, and continuously evolve.</b>
 
 Selamat datang. This is a space where curiosity meets conviction, ideas are explored, and possibilities are continuously pursued.
-</p>
-  <p class="links">
-    <a href="/resume/">Resume</a>
-    <a href="/projects/">Projects</a>
-    <a href="/blog/">Tulisan</a>
-  </p>
 </div>
