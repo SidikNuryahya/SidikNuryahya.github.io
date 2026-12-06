@@ -1,5 +1,4 @@
 ---
-title: sidik nuryahya
 layout: page
 ---
 <div class="hero">
