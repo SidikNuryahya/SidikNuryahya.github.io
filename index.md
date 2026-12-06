@@ -1,9 +1,7 @@
 ---
-title: home
+title: Welcome to My Personal Space.
 layout: home
 ---
-# Welcome to My Personal Space.
-
 **Curiosity drives exploration. Conviction shapes direction.**
 
 Hello, and welcome to my personal space.
