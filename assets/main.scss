@@ -32,9 +32,25 @@ a:hover { color: var(--amber); }
 
 .site-header { border-top: 0; border-bottom: 1px solid var(--line); }
 .site-title, .site-title:visited { color: var(--moon); font-family: Georgia, serif; }
-.site-nav { background-color: var(--bg-soft); border-color: var(--line); }
-.site-nav .page-link { color: var(--muted); }
-.site-nav .page-link:hover { color: var(--moon); }
+
+.site-nav { background: none; border: 0; }
+
+@media (max-width: 600px) {
+  .site-nav {
+    background-color: var(--bg-soft);
+    border: 1px solid var(--line);
+  }
+}
+
+@media (min-width: 601px) {
+  .site-nav .page-link {
+    padding: 6px 14px;
+    border-radius: 6px;
+  }
+  .site-nav .page-link:not(:last-child) { margin-right: 4px; }
+  .site-nav .page-link:hover { background: var(--bg-soft); }
+}
+
 .site-footer { border-top: 1px solid var(--line); color: var(--muted); }
 .post-meta { color: var(--muted); }
 pre, code { background: var(--bg-soft); border-color: var(--line); }
