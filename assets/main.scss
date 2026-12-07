@@ -33,7 +33,7 @@ a:hover { color: var(--amber); }
 .site-header { border-top: 0; border-bottom: 1px solid var(--line); }
 .site-title, .site-title:visited { color: var(--moon); font-family: Georgia, serif; }
 
-.site-nav { background: none; border: 0; }
+.site-nav { background: none; border: 0; color: var(--text);}
 
 @media (max-width: 600px) {
   .site-nav {
@@ -48,7 +48,7 @@ a:hover { color: var(--amber); }
     border-radius: 6px;
   }
   .site-nav .page-link:not(:last-child) { margin-right: 4px; }
-  .site-nav .page-link:hover { background: var(--moon); }
+  .site-nav .page-link:hover { background: var(--amber); }
 }
 
 .site-footer { border-top: 1px solid var(--line); color: var(--muted); }
